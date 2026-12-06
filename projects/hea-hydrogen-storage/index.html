@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>High Entropy Alloys for Hydrogen Storage | Quantum Crystals LLC</title>
+	<meta name="description" content="High-entropy alloys: the HEA Query research assistant presentation, news on HEAs for hydrogen storage, and related research on additively manufactured multi-principal element alloys.">
+	<meta property="og:site_name" content="Quantum Crystals LLC">
+	<meta property="og:title" content="High Entropy Alloys for Hydrogen Storage">
+	<meta property="og:description" content="HEA Query presentation, news, and related research on high-entropy alloys.">
+	<meta property="og:image" content="slides/slide-01.webp">
+	<link rel="shortcut icon" href="../../favicon.ico">
+	<link rel="stylesheet" href="../../css/main.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap">
+	<link rel="stylesheet" href="../../css/site.css">
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPR13SDM4F"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-YPR13SDM4F');
+	</script>
+</head>
+<body>
+	<!-- Projects panel: built by js/site.js from the list in js/projects.js -->
+	<aside class="panel" id="site-panel" aria-label="Projects"></aside>
+	<script src="../../js/projects.js"></script>
+	<script src="../../js/site.js"></script>
+
+	<main class="site-main" id="main">
+		<article class="page">
+			<header class="page-header">
+				<p class="page-eyebrow">Project 01 &middot; Materials research</p>
+				<h1 class="page-title">High Entropy Alloys for Hydrogen Storage</h1>
+				<p class="page-lede">
+					High-entropy alloys (HEAs) combine several principal elements in comparable proportions,
+					and they are being studied as candidates for solid-state hydrogen storage. This page brings
+					together our presentation on HEA Query, a research assistant for HEA literature and data,
+					a news article on HEAs and clean energy, and a related review of additively manufactured
+					multi-principal element alloys.
+				</p>
+				<div class="page-rule" aria-hidden="true"></div>
+				<nav class="chips" aria-label="On this page">
+					<a class="chip" href="#presentation">Presentation</a>
+					<a class="chip" href="#in-the-news">In the news</a>
+					<a class="chip" href="#related-research">Related research</a>
+				</nav>
+			</header>
+
+			<!-- Presentation -->
+			<section class="block" id="presentation" aria-labelledby="presentation-title">
+				<div class="block__head">
+					<h2 class="block__title" id="presentation-title">Presentation</h2>
+					<p class="block__meta">9 slides &middot; September 12, 2025</p>
+				</div>
+				<p class="block__intro">
+					<strong>HEA Query</strong> is an LLM-powered research assistant for high-entropy alloys. It
+					combines a corpus of about 3,500 HEA papers with experimental and theory datasets, and
+					answers natural-language questions with an LLM summary, matching alloy properties (such as
+					hardness and phase), and excerpts from the literature. Presented at the LLM Hackathon for
+					Applications and Materials in Chemistry 2025.
+				</p>
+				<p class="credit">Taradutt Pattnaik, Alexander Horvath, and Sanjeev K. Nayak &middot; Materials Science &amp; Engineering, University of Connecticut</p>
+
+				<div class="slider" data-slider role="region" aria-roledescription="carousel" aria-label="HEA Query presentation slides">
+					<div class="slider__viewport">
+						<ul class="slider__track" tabindex="0" aria-label="Slides. Use the left and right arrow keys to move between slides.">
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 1 of 9">
+								<img src="slides/slide-01.webp" width="1920" height="1080" alt="Title slide: LLM Hackathon for Applications and Materials in Chemistry 2025: HEA Query. Taradutt Pattnaik, Alexander Horvath, and Sanjeev K. Nayak, University of Connecticut, Materials Science and Engineering Department, September 12, 2025.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 2 of 9">
+								<img src="slides/slide-02.webp" width="1920" height="1080" loading="lazy" alt="Project summary: HEA Query is an LLM-powered research assistant for high-entropy alloys that combines literature search with experimental and theory datasets and supports natural-language queries. Outcome: scientific context from papers and matched alloy properties such as hardness and phase.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 3 of 9">
+								<img src="slides/slide-03.webp" width="1920" height="1080" loading="lazy" alt="HEA Query app output: a screenshot of the app answering a question about HEAs with an FCC structure and hardness above 200, showing the LLM answer and a table of matching alloys.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 4 of 9">
+								<img src="slides/slide-04.webp" width="1920" height="1080" loading="lazy" alt="Key features: a literature corpus of about 3,500 papers downloaded through APIs (CORE UK, arXiv, Nature and others) plus open-access IOP and AIP papers, parsed, chunked and indexed with FAISS; three structured datasets, cleaned and mapped to a schema; query processing from natural language to structured and unstructured results; and an interactive Gradio app with an LLM summary, tables and paper snippets.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 5 of 9">
+								<img src="slides/slide-05.webp" width="1920" height="1080" loading="lazy" alt="Example query: List alloys with FCC phase and hardness greater than 200 HV. Output: tabular results from datasets, relevant excerpts from HEA papers, and an LLM-generated summary.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 6 of 9">
+								<img src="slides/slide-06.webp" width="1920" height="1080" loading="lazy" alt="Technical overview, part 1. Resource 1, the literature corpus: PDF text extraction with PyMuPDF, deduplication by MD5, section parsing, semantic chunking into 500-token pieces, embedding with BAAI/bge-base-en, and indexing with FAISS.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 7 of 9">
+								<img src="slides/slide-07.webp" width="1920" height="1080" loading="lazy" alt="Technical overview, part 2. Resource 2, HEA datasets: experimental mechanical data (MPEA), machine-learning-predicted thermodynamic properties, and thermodynamic and structural descriptors. LLM setup: Mistral-7B-Instruct with synonym mapping (HV and hardness), numeric and categorical filters, and FAISS semantic similarity.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 8 of 9">
+								<img src="slides/slide-08.webp" width="1920" height="1080" loading="lazy" alt="App demo structure: a three-pane Gradio interface with an LLM answer in natural language, CSV matches with alloy property tables, and paper context with snippets from the literature. Scope: more than 250,000 paper chunks and 3 datasets.">
+							</li>
+							<li class="slider__slide" aria-roledescription="slide" aria-label="Slide 9 of 9">
+								<img src="slides/slide-09.webp" width="1920" height="1080" loading="lazy" alt="References: datasets from Borg (2020), Machaka and colleagues (2021) and Precker and colleagues (2021); the Mistral 7B and Mixtral of Experts papers; and open-access high-entropy alloy papers from AIP and IOP.">
+							</li>
+						</ul>
+						<button class="slider__nav slider__nav--prev" type="button" aria-label="Previous slide">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+						</button>
+						<button class="slider__nav slider__nav--next" type="button" aria-label="Next slide">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+						</button>
+					</div>
+					<div class="slider__bar">
+						<span class="slider__count" aria-live="polite">1 / 9</span>
+						<div class="slider__thumbs">
+							<button class="slider__thumb" type="button" aria-label="Go to slide 1"><img src="slides/thumb-01.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 2"><img src="slides/thumb-02.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 3"><img src="slides/thumb-03.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 4"><img src="slides/thumb-04.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 5"><img src="slides/thumb-05.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 6"><img src="slides/thumb-06.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 7"><img src="slides/thumb-07.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 8"><img src="slides/thumb-08.webp" width="384" height="216" alt="" loading="lazy"></button>
+							<button class="slider__thumb" type="button" aria-label="Go to slide 9"><img src="slides/thumb-09.webp" width="384" height="216" alt="" loading="lazy"></button>
+						</div>
+						<button class="slider__fs" type="button" aria-label="View full screen" aria-pressed="false" title="Full screen">
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+						</button>
+					</div>
+				</div>
+
+				<div class="actions">
+					<a class="btn btn--primary" href="hea-query-presentation.pdf" download>
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+						Download slides <span class="btn__note">(PDF, 323 KB)</span>
+					</a>
+				</div>
+			</section>
+
+			<!-- In the news -->
+			<section class="block" id="in-the-news" aria-labelledby="news-title">
+				<div class="block__head">
+					<h2 class="block__title" id="news-title">In the news</h2>
+					<p class="block__meta">The Conversation &middot; August 13, 2026</p>
+				</div>
+				<article class="card">
+					<p class="card__kicker">The Conversation</p>
+					<h3 class="card__title">
+						<a href="https://theconversation.com/a-new-class-of-metals-could-transform-africas-clean-energy-economy-scientists-explain-282572" target="_blank" rel="noopener">A new class of metals could transform Africa&rsquo;s clean energy economy &ndash; scientists explain</a>
+					</h3>
+					<p class="card__byline">
+						By <strong>Prof. Michael Oluwatosin Bodunrin</strong>, University of the Witwatersrand, South Africa,
+						with Abdalrhaman Koko (National Physical Laboratory) and Nihad Omer (Sudan University of Science and Technology)
+					</p>
+					<p class="card__text">
+						The authors explain why high-entropy alloys are promising for solid-state hydrogen storage, and
+						how African countries, which already mine many of the elements involved, could move from exporting
+						raw minerals to producing advanced alloys.
+					</p>
+					<div class="actions">
+						<a class="btn" href="https://theconversation.com/a-new-class-of-metals-could-transform-africas-clean-energy-economy-scientists-explain-282572" target="_blank" rel="noopener">
+							Read the article on The Conversation
+							<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+						</a>
+					</div>
+				</article>
+			</section>
+
+			<!-- Related research -->
+			<section class="block" id="related-research" aria-labelledby="research-title">
+				<div class="block__head">
+					<h2 class="block__title" id="research-title">Related research</h2>
+					<p class="block__meta"><em>Aerospace</em> &middot; 2026</p>
+				</div>
+				<article class="card pub">
+					<a class="pub__cover" href="looby-2026-aerospace-mpea-turbine-blades.pdf" aria-label="Open the paper (PDF)">
+						<img src="paper-cover.webp" width="900" height="1273" loading="lazy" alt="First page of the paper in Aerospace">
+					</a>
+					<div>
+						<p class="card__kicker">Review article &middot; Open access</p>
+						<h3 class="card__title">Advances in Additively Manufactured Multi-Principal Element Alloys for Turbine Blades in Next Generation Jet Engines</h3>
+						<p class="card__byline">Kenneth Looby, Nadir Yilmaz, Peter Omoniyi, Abimbola Ojomo, Mehdi Amiri, Olu Bamiduro, and Gbadebo Owolabi</p>
+						<p class="card__cite"><em>Aerospace</em> 2026, 13, 395 &middot; <a href="https://doi.org/10.3390/aerospace13050395" target="_blank" rel="noopener">doi:10.3390/aerospace13050395</a></p>
+						<p class="card__text">
+							A review of high- and medium-entropy alloys made by laser powder bed fusion (LPBF), assessed as
+							turbine-blade materials for next-generation hybrid-electric jet engines, with a focus on the tensile,
+							fatigue, and dynamic properties reported from 2020 to 2025.
+						</p>
+						<details class="abstract">
+							<summary>Read the abstract</summary>
+							<p>
+								In the 21st century, the desire for improved fuel efficiency of engines, lower fuel prices, and the
+								need to reduce greenhouse gas emissions such as CO<sub>2</sub> and NO<sub>x</sub> are leading the
+								aviation industry to seek hybrid-electric jet engines for commercial aircraft. These aircraft will have
+								greater maintenance challenges due to additional components requiring more reliable materials for the
+								engine&rsquo;s parts, such as turbine blades. Turbine blades must be composed of materials that have
+								enhanced fatigue performance. Resistance to dynamic loads and high strength will be needed to ensure
+								modern gas turbine blades are as reliable as possible. This review paper examines hybrid-electric engine
+								turbine blades and subsequently introduces additive manufacturing (AM) and multi-principal element alloys
+								(MPEAs) with a focus on laser powder bed fusion (LPBF), high-entropy alloys (HEAs), and medium-entropy
+								alloys (MEAs). The tensile properties of LPBF HEAs range from 5 to 47% elongation and a UTS of
+								572&ndash;1640 MPa, while LPBF MEAs range from 8 to 73.9% and a UTS of 573&ndash;1382 MPa. This study
+								focused on dynamic and fatigue properties while acknowledging gaps in high-temperature testing. The
+								combination of mechanical properties with the ability to control internal geometry makes these AM alloys
+								an attractive option for the next generation of gas turbine blades.
+							</p>
+						</details>
+						<div class="actions">
+							<a class="btn btn--primary" href="looby-2026-aerospace-mpea-turbine-blades.pdf">
+								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20zM14 3.5V8h4M9.5 12.5h5M9.5 16h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+								Read the paper <span class="btn__note">(PDF, 6.4 MB)</span>
+							</a>
+							<a class="btn" href="https://doi.org/10.3390/aerospace13050395" target="_blank" rel="noopener">
+								View at MDPI
+								<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8m0 0H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+							</a>
+						</div>
+						<p class="card__fine">&copy; 2026 by the authors. Licensee MDPI, Basel, Switzerland. Open access under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution (CC BY 4.0) license</a>; reproduced here unchanged.</p>
+					</div>
+				</article>
+			</section>
+		</article>
+
+		<footer class="page-foot">
+			<span>&copy; 2026 Quantum Crystals LLC</span>
+			<a href="mailto:sales@qcnh.net">sales@qcnh.net</a>
+		</footer>
+	</main>
+</body>
+</html>

@@ -5,10 +5,8 @@ $(document).ready(function(){
     console.log("js is (t)werking");
     $('#typedJS').typed({
       strings: [
-      "Welcome to Quantum Crystals LLC!",
-      "Here, you may find all your crystalline sample needs met",
-      "We offer magnetic, superconducting, kagome lattice, and other types of materials",
-      "Please contact us for an order or check out the links below!",
+      "Welcome!",
+      "Materials Science and Engineering Innovations are developed here.",
       "... :)",
       ],
       typeSpeed: 60,

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alexander Jacob Horvath | Resume</title>
+<link rel="stylesheet" href="pdf.css">
+<style>
+  body { font-size: 9.5pt; line-height: 1.37; }
+  .page { display: block; padding: 0.5in 0.7in 0.4in; }
+
+  /* Last-baseline alignment puts the website on the role line's baseline; the
+     contact block's line-height then puts the email on the name's baseline. */
+  .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: last baseline;
+    padding-bottom: 9pt;
+  }
+  .head .name {
+    font-size: 25pt;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .head .role {
+    margin-top: 6pt;
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .head .reach {
+    text-align: right;
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    line-height: 17.25pt;
+    color: var(--muted);
+  }
+
+  h2 {
+    margin: 13pt 0 4pt;
+    display: flex;
+    align-items: center;
+    gap: 9pt;
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h2::after { content: ""; flex: 1; height: 0.75pt; background: var(--rule); }
+
+  .entry {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 14pt;
+    align-items: baseline;
+  }
+  .entry + .entry { margin-top: 5pt; }
+  .entry .what b { font-weight: 600; color: var(--ink); }
+  .entry .what .where { color: var(--muted); }
+  .entry .when {
+    font-size: 8.8pt;
+    color: var(--muted);
+    white-space: nowrap;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .entry .sub { grid-column: 1 / -1; margin-top: 1pt; font-size: 9pt; font-style: italic; color: var(--muted); }
+  .entry ul { grid-column: 1 / -1; margin: 3pt 0 0; padding-left: 13pt; }
+  .entry li { margin: 1pt 0; padding-left: 2pt; }
+  .entry li::marker { color: var(--accent); }
+
+  .edu .entry + .entry { margin-top: 3pt; }
+
+  .rows {
+    display: grid;
+    grid-template-columns: 1.15in 1fr;
+    column-gap: 12pt;
+    row-gap: 4pt;
+    margin: 0;
+  }
+  .rows dt { font-weight: 600; color: var(--ink); }
+  .rows dd { margin: 0; }
+  .rows .note { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="head">
+      <div>
+        <div class="name">Alexander Jacob Horvath</div>
+        <div class="role">CEO and Founder &middot; Quantum Crystals LLC</div>
+      </div>
+      <div class="reach">
+        <div>New Haven, CT &middot; <a href="mailto:ajhorvath@uconn.edu">ajhorvath@uconn.edu</a></div>
+        <div><a href="https://superbquantumcrystals.com">superbquantumcrystals.com</a></div>
+      </div>
+    </div>
+    <div class="crystal-rule"></div>
+  </header>
+
+  <section class="edu">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="what"><b>Ph.D., Materials Science and Engineering</b> <span class="where">&middot; University of Connecticut</span></div>
+      <div class="when">Expected May 2027</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>M.S., Materials Science and Engineering</b> <span class="where">&middot; University of Connecticut</span></div>
+      <div class="when">2026</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>B.S., Materials Science and Engineering</b> <span class="where">&middot; University of Wisconsin&ndash;Madison</span></div>
+      <div class="when">2013 &ndash; 2019</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research Experience</h2>
+    <div class="entry">
+      <div class="what"><b>Seok-Woo Lee Lab</b> <span class="where">&middot; Department of Materials Science and Engineering, University of Connecticut</span></div>
+      <div class="when">Jan 2022 &ndash; Present</div>
+      <ul>
+        <li>Perform nanoindentation on intermetallic compounds, high-entropy alloys, and composite materials</li>
+        <li>Fabricate micropillars by focused ion beam (FIB) milling and conduct micropillar compression experiments</li>
+        <li>Run molecular dynamics simulations of dislocations</li>
+        <li>Determine the morphology and crystallographic planes of intermetallic compounds by X-ray diffraction (XRD)</li>
+        <li>Write and edit research manuscripts</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="what"><b>Zoet and Marcott Labs</b> <span class="where">&middot; Department of Geosciences, University of Wisconsin&ndash;Madison</span></div>
+      <div class="when">Sep 2014 &ndash; May 2019</div>
+      <div class="sub">Prof. Lucas Zoet (Glaciology) and Prof. Shaun Marcott (Climatology)</div>
+      <ul>
+        <li>Designed experiments with Prof. Zoet to measure the activation energy of stress mechanisms in glacial ice</li>
+        <li>Fabricated experimental apparatus using a variety of hand tools and machine shop equipment</li>
+        <li>Collected and processed glacial erratic samples from the Adirondack Mountains with Prof. Marcott</li>
+        <li>Completed graduate-level coursework in glacier mechanics; attended graduate seminars in regional glacial geology</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <div class="entry">
+      <div class="what"><b>Metallic glass wire-based springs</b> <span class="where">&middot; <i>Materials &amp; Design</i></span></div>
+      <div class="when">Aug 2026</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>Tensile Behavior of Micron-Sized Niobium Single Crystals: The Effect of Sample Dimension, Low Temperature, and Dislocation Density</b> <span class="where">&middot; <i>Scripta Materialia</i></span></div>
+      <div class="when">May 2026</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>Fly-through, Large-particle Synthesis of Extreme Materials</b> <span class="where">&middot; <i>Science</i> (under review)</span></div>
+      <div class="when">Expected 2026</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Presentations &amp; Recognition</h2>
+    <div class="entry">
+      <div class="what"><b>Materials Research Society (MRS)</b> <span class="where">&middot; Speaker, <i>Mechanical Behavior of ThCr<sub>2</sub>Si<sub>2</sub>-Structured Compounds</i></span></div>
+      <div class="when">Dec 2024, Dec 2025</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>The Minerals, Metals &amp; Materials Society (TMS)</b> <span class="where">&middot; Speaker, <i>Tension&ndash;Compression Asymmetry of BCC Metals</i></span></div>
+      <div class="when">Mar 2024</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>Hilldale-Holstrom Undergraduate Research Fellowship</b> <span class="where">&middot; <i>Material Properties of Debris-Laden Ice</i></span></div>
+      <div class="when">May 2016</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Software &amp; Instrumentation</h2>
+    <dl class="rows">
+      <dt>Software</dt>
+      <dd>MATLAB, LAMMPS <span class="note">(data analysis, molecular dynamics simulation)</span></dd>
+      <dt>Mechanical testing</dt>
+      <dd>Nanoindentation, micropillar compression</dd>
+      <dt>Characterization</dt>
+      <dd>XRD, FIB, SEM, optical microscopy <span class="note">(sample preparation and characterization)</span></dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Advanced Coursework</h2>
+    <p>Transport Phenomena&nbsp;&middot; Structures of Materials&nbsp;&middot; Thermodynamics of Materials&nbsp;&middot;
+      Failure Analysis&nbsp;&middot; Materials Characterization&nbsp;&middot; Ceramics&nbsp;&middot;
+      Classical Atomic-Level Simulations&nbsp;&middot; Solidification of Alloys</p>
+  </section>
+
+  <section>
+    <h2>Extracurricular</h2>
+    <div class="entry">
+      <div class="what"><b>SuperSurface LLC</b> <span class="where">&middot; Owner and CEO of a metals surface-modification startup</span></div>
+      <div class="when">Sep 2023 &ndash; Present</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>UConn Concert Band and Jazz Combos</b> <span class="where">&middot; Tenor saxophonist and bass clarinetist</span></div>
+      <div class="when">Jan 2022 &ndash; Present</div>
+    </div>
+    <div class="entry">
+      <div class="what"><b>UW&ndash;Madison Rowing</b> <span class="where">&middot; 13th place, Third Varsity Eight, 2014 IRA Regatta</span></div>
+      <div class="when">Sep 2013 &ndash; Jan 2015</div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

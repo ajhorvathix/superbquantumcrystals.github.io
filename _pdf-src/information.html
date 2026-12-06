@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Company Information | Quantum Crystals LLC</title>
+<link rel="stylesheet" href="pdf.css">
+<style>
+  .content { padding-top: 0.4in; }
+  .content h1 {
+    margin-top: 8pt;
+    font-size: 24pt;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  .lead { margin-top: 14pt; font-size: 11.5pt; line-height: 1.6; color: var(--ink); }
+  .content .body-copy { margin-top: 10pt; font-size: 10.5pt; line-height: 1.62; }
+
+  h2 {
+    margin: 20pt 0 9pt;
+    display: flex;
+    align-items: center;
+    gap: 10pt;
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h2::after { content: ""; flex: 1; height: 0.75pt; background: var(--rule); }
+
+  .person {
+    padding: 13pt 16pt 14pt;
+    background: var(--tint);
+    border-left: 3pt solid var(--accent);
+  }
+  .person .who {
+    display: flex;
+    align-items: baseline;
+    gap: 12pt;
+    padding-bottom: 8pt;
+    margin-bottom: 8pt;
+    border-bottom: 0.75pt solid var(--rule);
+  }
+  .person .name { font-size: 15pt; font-weight: 600; color: var(--ink); line-height: 1.25; }
+  .person .role {
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .degrees { margin: 0; font-size: 9.5pt; line-height: 1.5; }
+  .degree {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 14pt;
+    align-items: baseline;
+  }
+  .degree + .degree { margin-top: 2pt; }
+  .degree b { font-weight: 600; color: var(--ink); }
+  .degree .where { color: var(--muted); }
+  .degree .when { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .person .focus { margin-top: 8pt; font-size: 9.5pt; line-height: 1.5; text-wrap: balance; }
+  .person .focus b { font-weight: 600; color: var(--ink); }
+
+  .status { font-size: 10.5pt; line-height: 1.62; }
+  .status strong { font-weight: 600; color: var(--ink); }
+
+  .contact {
+    display: grid;
+    grid-template-columns: 0.9in 1fr;
+    align-items: baseline;
+    row-gap: 4pt;
+    margin: 0;
+    font-size: 10.5pt;
+  }
+  .contact dt {
+    font-family: var(--mono);
+    font-size: 8.5pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .contact dd { margin: 0; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="band">
+    <div>
+      <div class="wordmark">Quantum Crystals LLC</div>
+      <div class="tagline">Materials Science and Engineering</div>
+    </div>
+    <div class="site"><a href="https://superbquantumcrystals.com">superbquantumcrystals.com</a></div>
+  </header>
+  <div class="crystal-rule"></div>
+
+  <main class="content">
+    <p class="eyebrow">Company Information</p>
+    <h1>About Quantum Crystals LLC</h1>
+    <p class="lead">
+      Quantum Crystals LLC is a materials science and engineering company focused on
+      single-crystal growth and the development of new materials. Its work builds on
+      well-established synthesis techniques, including the solution growth of single
+      crystals from metallic fluxes.
+    </p>
+    <p class="body-copy">
+      The company aims to give academic and industrial researchers in materials science, physics,
+      and related fields access to high-quality single crystals and the functional, hierarchical
+      structures made from them. Areas of interest include superconductors, topological
+      insulators, and kagome-lattice intermetallics&mdash;quantum materials relevant to quantum
+      computing research&mdash;as well as superelastic materials and nanoporous carbon. Quantum
+      Crystals also conducts independent research to advance these materials.
+    </p>
+
+    <h2>Leadership</h2>
+    <div class="person">
+      <div class="who">
+        <div class="name">Alexander Jacob Horvath</div>
+        <div class="role">CEO and Founder</div>
+      </div>
+      <div class="degrees">
+        <div class="degree">
+          <div><b>Ph.D., Materials Science and Engineering</b> <span class="where">&middot; University of Connecticut</span></div>
+          <div class="when">Expected May 2027</div>
+        </div>
+        <div class="degree">
+          <div><b>M.S., Materials Science and Engineering</b> <span class="where">&middot; University of Connecticut</span></div>
+          <div class="when">2026</div>
+        </div>
+        <div class="degree">
+          <div><b>B.S., Materials Science and Engineering</b> <span class="where">&middot; University of Wisconsin&ndash;Madison</span></div>
+          <div class="when">2013 &ndash; 2019</div>
+        </div>
+      </div>
+      <p class="focus">
+        <b>Research:</b> nanoindentation and focused ion beam (FIB) micropillar compression of
+        intermetallic compounds and high-entropy alloys, molecular dynamics simulation of dislocations,
+        X-ray diffraction, and crystal growth.
+      </p>
+    </div>
+
+    <h2>Current Status</h2>
+    <p class="status">
+      <strong>Currently, no products or services are for sale.</strong>
+      Quantum Crystals LLC is in the process of applying for Small Business Innovation
+      Research (SBIR) funding.
+    </p>
+
+    <h2>Contact</h2>
+    <dl class="contact">
+      <dt>Email</dt>
+      <dd><a href="mailto:sales@qcnh.net">sales@qcnh.net</a></dd>
+      <dt>Web</dt>
+      <dd><a href="https://superbquantumcrystals.com">superbquantumcrystals.com</a></dd>
+      <dt>LinkedIn</dt>
+      <dd><a href="https://www.linkedin.com/company/qcnh">linkedin.com/company/qcnh</a></dd>
+    </dl>
+  </main>
+
+  <footer class="footer">
+    <span>Quantum Crystals LLC</span>
+    <span>Updated December 2026</span>
+  </footer>
+</div>
+</body>
+</html>

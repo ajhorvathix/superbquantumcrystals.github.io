@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--
+	TEMPLATE FOR A NEW PROJECT PAGE (this file is not published: names starting
+	with "_" are skipped by GitHub Pages).
+
+	1. Create a folder:  projects/<project-name>/
+	2. Copy this file into it as  index.html  and replace the [bracketed] text.
+	   Put the project's images and PDFs in the same folder.
+	3. Add the project to js/projects.js. Its "path" is
+	   "projects/<project-name>/" and each "sections" id must match a
+	   <section id="..."> below.
+
+	Building blocks available (see the two existing project pages for examples):
+	  .block (a titled section), .card (a boxed item), .btn / .btn--primary,
+	  .note (a highlighted note), .doc (stacked page images), .slider (slides).
+-->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>[Project title] | Quantum Crystals LLC</title>
+	<meta name="description" content="[One-sentence description for search results]">
+	<meta property="og:site_name" content="Quantum Crystals LLC">
+	<meta property="og:title" content="[Project title]">
+	<link rel="shortcut icon" href="../../favicon.ico">
+	<link rel="stylesheet" href="../../css/main.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap">
+	<link rel="stylesheet" href="../../css/site.css">
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-YPR13SDM4F"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-YPR13SDM4F');
+	</script>
+</head>
+<body>
+	<!-- Projects panel: built by js/site.js from the list in js/projects.js -->
+	<aside class="panel" id="site-panel" aria-label="Projects"></aside>
+	<script src="../../js/projects.js"></script>
+	<script src="../../js/site.js"></script>
+
+	<main class="site-main" id="main">
+		<article class="page">
+			<header class="page-header">
+				<p class="page-eyebrow">Project [03] &middot; [Category]</p>
+				<h1 class="page-title">[Project title]</h1>
+				<p class="page-lede">[Two or three sentences introducing the project.]</p>
+				<div class="page-rule" aria-hidden="true"></div>
+			</header>
+
+			<section class="block" id="overview" aria-labelledby="overview-title">
+				<div class="block__head">
+					<h2 class="block__title" id="overview-title">[Section title]</h2>
+					<p class="block__meta">[Optional detail, e.g. a date]</p>
+				</div>
+				<p class="block__intro">[Section text.]</p>
+				<div class="actions">
+					<a class="btn btn--primary" href="[file.pdf]">[Download or open something]</a>
+				</div>
+			</section>
+		</article>
+
+		<footer class="page-foot">
+			<span>&copy; 2026 Quantum Crystals LLC</span>
+			<a href="mailto:sales@qcnh.net">sales@qcnh.net</a>
+		</footer>
+	</main>
+</body>
+</html>

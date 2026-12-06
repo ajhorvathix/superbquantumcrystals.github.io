@@ -10,15 +10,15 @@
 
   gtag('config', 'G-YPR13SDM4F');
 </script>
-	<title>Advanced materials growth and design</title>
+	<title>Quantum Crystals LLC | Advanced materials growth and design</title>
 
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name ="viewport" content="width = device-width, initial-scale = 1.0">
 	
-	<meta property="og:site_name" content="=superbquantumcrystals.com" />
+	<meta property="og:site_name" content="Quantum Crystals LLC" />
 
-	<meta property="og:title" content="Company site" />
+	<meta property="og:title" content="Quantum Crystals LLC" />
 
 	<meta name="description" content="Company site">
 	<meta name="description" content="Company site.">
@@ -28,6 +28,8 @@
 
 	<link rel="shortcut icon" href="favicon.ico"/>  <!--Appearently you don't need this link but i kept it anyway-->
 	<link rel="stylesheet" type="text/css" href="css/main.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap">
+	<link rel="stylesheet" type="text/css" href="css/site.css">
 </head>
 
 <body>
@@ -36,33 +38,38 @@
 		<p><a href="">Current Project : Top Secret app!</a></p>
 	</div> -->
 
-	<nav>
-    <ul>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+	<!-- Projects panel: built by js/site.js from the list in js/projects.js -->
+	<aside class="panel" id="site-panel" aria-label="Projects"></aside>
+	<script src="js/projects.js"></script>
+	<script src="js/site.js"></script>
 
+	<main class="site-main" id="main">
 	<div class="mainContent">
 		<h1 class="nojs">Quantum Crystals LLC</h1>
 		<h1><span id="typedJS"></span></h1>
 
 		<figure>
 
-			<a href="/order-form.pdf"><img src="img/order-icon.png" /></a>
-			<a href="/information.pdf"><img src="img/information.jpg" /></a>
-			<a href="/ajh-resume-2025b.pdf"><img src="img/cv.jpg" /></a>
-			<a href="https://www.linkedin.com/company/qcnh"><img src="img/linkedin-logo--white.png" /></a>
+			<a href="/order-form.pdf" title="Order form"><img src="img/order-icon.png" alt="Order form" /></a>
+			<a href="/information.pdf" title="Company information"><img src="img/information.jpg" alt="Company information" /></a>
+			<a href="/ajh-resume-2025b.pdf" title="Resume: Alexander Jacob Horvath, CEO and Founder"><img src="img/cv.jpg" alt="Resume" /></a>
+			<a href="https://www.linkedin.com/company/qcnh" title="Quantum Crystals LLC on LinkedIn"><img src="img/linkedin-logo--white.png" alt="LinkedIn" /></a>
 
 
 		</figure>
 			<p>
+				Limited services and information are currently available.<br class="break-wide" />
+				This company is in the process of applying for <abbr title="Small Business Innovation Research">SBIR</abbr> funding.
+			</p>
+			<p>
 				Contact: sales@qcnh.net
 			</p>
 			<p>
-				<span class="nojs">2021</span>
-				<script>document.write(new Date().getFullYear())</script>
+				&copy; <span id="year">2026</span> Quantum Crystals LLC
+				<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 			</p>
 	</div>
+	</main>
 
 	
 	

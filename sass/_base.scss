@@ -35,12 +35,15 @@ body {
 
 .mainContent{
 	margin-top: 150px;
+	padding: 0 16px;
 	@media (min-width:720px){
 		position:absolute;
 	    top:50%;
 	    left:50%;
-	    transform:translate(-50%,-50%); 
-	    padding:0; 
+	    transform:translate(-50%,-50%);
+	    width: 90%;
+	    max-width: 1200px;
+	    padding:0;
 	    text-align: center; 
 	    margin-top: 0px; 
 	}
@@ -80,10 +83,23 @@ body {
 	
 	p{
 		text-align: center;
-		font-size: 0.6em;
+		font-size: 0.75em;
+		text-wrap: balance;
 		@media (min-width:720px){
     		font-size: 1em;
     	}
+
+		// Line break used only on wider screens; on phones the text flows.
+		.break-wide{
+			@media (max-width:719px){
+				display: none;
+			}
+		}
+	}
+
+	// Keep the SBIR abbreviation's hover expansion without a link-like underline.
+	abbr[title]{
+		text-decoration: none;
 	}
 }
 
